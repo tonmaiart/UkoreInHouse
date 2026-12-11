@@ -1,6 +1,6 @@
 # Quick Open Scene
 
-เมนูลัดใน Unity สำหรับเปิด scene ของแต่ละ sequence พร้อมเปิด Timeline ของ scene นั้นและล็อกไว้ให้เลย ไม่ต้องไล่หาไฟล์ใน `Assets/Timeline` เอง
+เมนูลัดใน Unity สำหรับเปิด scene ของแต่ละห้อง ถ้า scene นั้นมี Timeline จะเปิด Timeline ของ scene นั้นและล็อกไว้ให้เลย ไม่ต้องไล่หาไฟล์เอง
 
 เปิดใช้: เมนูด้านบนของ Unity **UkoreHub > Quick Open Scene** แล้วเลือกห้อง
 
@@ -8,6 +8,8 @@
 | --- | --- |
 | **Kafka Bedroom (KBA)** | `Assets/Timeline/KBA/KBA.unity` |
 | **Entrance Room (ETA)** | `Assets/Timeline/ETA/ETA_scene.unity` |
+| **Aquarium** | `Assets/Map/Aquarium/Aquarium.unity` (ยังไม่มี Timeline) |
+| **Experimental Room** | `Assets/Map/ExperimentalRoom/ExperimentalRoom.unity` (ยังไม่มี Timeline) |
 
 ## สิ่งที่ทำให้อัตโนมัติ
 
