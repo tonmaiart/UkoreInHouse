@@ -2,7 +2,7 @@
 
 Prefab น้ำสำเร็จรูปสำหรับตู้ปลาหรือสระ ในชิ้นเดียวมีทั้งมวลน้ำสีน้ำเงิน ผิวน้ำแบบ stylized แสงคลื่นใต้น้ำ และฟองอากาศ
 
-เปิดใช้: ลาก `Assets/VFX/Water/Prefabs/PF_Water.prefab` ลงใน scene แล้วปรับที่ component **Water Volume** (ตู้ใน `Aquarium.unity` ใส่ไว้ให้ครบแล้ว)
+เปิดใช้: ลาก `Assets/VFX/Water/Prefabs/PF_Water.prefab` ลงใน scene แล้วปรับที่ component **Water Volume** (ตู้ใน `Aquarium.unity` ใส่ไว้ให้ครบแล้ว ตู้ผนังใช้น้ำก้อนใหญ่ร่วมกันหลังผนัง อยู่ใน `BigWater`)
 
 ![ส่วนประกอบของน้ำ](../assets/images/unity_water_ui.png)
 
