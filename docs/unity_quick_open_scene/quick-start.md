@@ -10,6 +10,7 @@
 | **Entrance Room (ETA)** | `Assets/Timeline/ETA/ETA_scene.unity` |
 | **Aquarium** | `Assets/Map/Aquarium/Aquarium.unity` (ยังไม่มี Timeline) |
 | **Experimental Room** | `Assets/Map/ExperimentalRoom/ExperimentalRoom.unity` (ยังไม่มี Timeline) |
+| **Danger Zone** | `Assets/Map/DangerZone/DangerZone.unity` (ยังไม่มี Timeline) |
 
 ## สิ่งที่ทำให้อัตโนมัติ
 
