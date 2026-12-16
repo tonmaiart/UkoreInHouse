@@ -150,6 +150,6 @@
 | Prefab ไม่ได้ Material | ยังไม่ได้รัน Build Materials หรือ `{AssetId}` ไม่ตรงกัน |
 | พื้นผิวมันผิดปกติ | Channel A ของ `MOS` อาจยังเป็น Roughness หรือยังไม่ได้ปิด sRGB |
 | พื้นผิวมืดผิดปกติ | Channel G ของ `MOS` อาจเป็น 0 ถ้าไม่มี AO ให้ใส่ 255 |
-| ฉากดูเรียบ ไม่มีมิติ | ไฟหลักส่องเฉพาะ Light Layer 1 ให้ตั้ง **Rendering Layer Mask** ของ Mesh ในฉากเป็น Light Layer 1 |
+| ฉากดูเรียบหรือมืด ไม่มีมิติ | `OverallLight` ส่องเฉพาะตัวละคร Toon ไม่ส่องห้อง ให้เพิ่มไฟของห้องเองใน scene (Rendering Layers เป็น Default) อย่าย้าย Mesh ของห้องไป Light Layer 1 |
 | Material ขาด Map บางตัว | `{MapName}` ไม่ตรงกับ Slot ใน Mapping Template |
 | Material ที่ใส่เองหาย | รัน Assign Materials ซ้ำ ระบบทับของเดิม |

@@ -8,7 +8,7 @@ Key เก็บแยกไว้ในไฟล์ของ sequence เอง
 
 ## มีอะไรบ้าง
 
-1. **Object `FacialLight`** ใน Hierarchy: ตัวที่ใช้ key เงา ใน Inspector ส่วน `SDF Face Light Driver` ตั้ง Effect Source เป็น `None` (ไม่วัดแสงหรือมุมอะไรเลย) มีช่องที่ key ได้ 2 ช่อง
+1. **Object `FaceShadow`** ใน Hierarchy (ชื่อเดิม `FacialLight` ไม่ใช่ไฟ): ตัวที่ใช้ key เงา ใน Inspector ส่วน `SDF Face Shadow Driver` มีช่องที่ key ได้ 2 ช่อง
    - **Left Shadow** เงาที่เข้ามาจากขอบหน้าฝั่งซ้ายของตัวละคร (ซ้ายของ Kafka เอง ไม่ใช่ซ้ายของจอ)
    - **Right Shadow** เงาที่เข้ามาจากขอบหน้าฝั่งขวาของตัวละคร
      - `0` = ไม่มีเงาจากฝั่งนั้น, `0.5` = เงาเข้ามาถึงกลางหน้า, `1` = เงาทั้งหน้า
@@ -28,7 +28,7 @@ Key เก็บแยกไว้ในไฟล์ของ sequence เอง
 
 1. เปิด scene แล้วเลือก Timeline ตามด้านบน
 2. กดปุ่ม Record (วงกลมแดง) ที่ track `Kafka SDF`
-3. เลื่อนหัวอ่านไปเฟรมที่ต้องการ แล้วเลือก `FacialLight` และแก้ **Left Shadow** / **Right Shadow** ใน Inspector ทุกครั้งที่แก้จะเกิด key ใหม่ที่เฟรมนั้น
+3. เลื่อนหัวอ่านไปเฟรมที่ต้องการ แล้วเลือก `FaceShadow` และแก้ **Left Shadow** / **Right Shadow** ใน Inspector ทุกครั้งที่แก้จะเกิด key ใหม่ที่เฟรมนั้น
 4. กด Record อีกครั้งเพื่อหยุด แล้วกด Save
 5. ถ้าอยากปรับละเอียด ให้ดับเบิลคลิก clip แล้วแก้ curve ใน Curve Editor
 

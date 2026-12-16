@@ -128,8 +128,9 @@ Component บน Prefab แล้วผูก Avatar ที่ Generate จา�
 รันซ้ำกับ Actor ที่ Setup แล้วก็แค่ยืนยัน Wiring เดิม ไม่พังอะไร
 
 และตั้งค่าที่ช็อตต้องใช้ให้เลย: Animator เป็น Always Animate (ไม่งั้นตัวละครจะหายจาก
-วิดีโอตอนอยู่นอกกล้อง) และ Mesh ที่ยังอยู่ Default Layer ย้ายไป Light Layer 1 (ไม่งั้น
-ไฟ Toon ไม่โดน ตัวจะดำ) ถ้าเลือก Add Only ค่า Layer ที่ตั้งเองไว้จะอยู่เหมือนเดิม ส่วน
+วิดีโอตอนอยู่นอกกล้อง) ส่วนตัวละครที่ใช้ Material `Ukore/Toon` Mesh ที่ยังอยู่ Default Layer
+จะย้ายไป Light Layer 1 (ไม่งั้น `OverallLight` ไม่โดน ตัวจะดำ) ของประกอบฉากอย่างลูกรูบิก
+อยู่ Default เหมือนเดิม เพราะไฟนี้ใช้กับตัวละคร Toon เท่านั้น ถ้าเลือก Add Only ค่า Layer ที่ตั้งเองไว้จะอยู่เหมือนเดิม ส่วน
 Add and Overwrite สร้าง Prefab ใหม่ ค่าที่ตั้งเองจะหาย ต้องตั้งใหม่
 
 **Import Mode:** Clean and Import / Import Append / Import Append and Replace

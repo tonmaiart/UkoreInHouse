@@ -6,20 +6,16 @@
 ### 1.1) SDF Shader Settings (อยู่ใน Ukore Toon Shader Material)
 ![Asset Importer](../assets/images/sdf_shader_settings.png)
 
-เป็นระบบที่ทำให้เราเพิ่ม SDF Map เข้าไปได้ โดยปกติจะใช้กับใบหน้าตัวละคร เป็นการ Fixed Shadow ของ ใบหน้า โดยอิงจากทิศทางของ Source ที่ต้องการ ซึ่งอาจจะเป็น Directional Light หรือ Custom Object ใดๆก็ได้
+เป็นระบบที่ทำให้เราเพิ่ม SDF Map เข้าไปได้ ใช้กับใบหน้าตัวละคร เพื่อให้เงาบนหน้าเป็นรูปทรงที่วาดไว้ ไม่เพี้ยนตาม Mesh
 
-### 1.2) SDF Face Light Driver
+### 1.2) SDF Face Shadow Driver
 
-![Asset Importer](../assets/images/sdf_light_driver_component.png)
+Component ที่ใช้คุมเงาบนหน้า **ทิศของแสงบนหน้ากำหนดเองด้วยมือ** ไม่มีการวัดจากไฟในฉากแล้ว (ตั้งแต่ 16 ธ.ค. 2026) ใน scene ของ ETA และ KBA อยู่ที่ object `FaceShadow` (ชื่อเดิม `FacialLight`)
 
-ต้อง Assign Component นี้ให้ Object ใดก็ได้ใน Scene เพื่อ Setting Vector ดังนี้
+- **Left Shadow / Right Shadow** : เงาเข้ามาจากขอบหน้าฝั่งซ้าย / ขวาของตัวละครแค่ไหน (0 = ไม่มีเงา, 1 = ทั้งหน้า)
+- **Joint Transform** : Joint หัวของตัวละคร ใช้บอกว่าฝั่งไหนซ้ายฝั่งไหนขวา ตั้งไว้ให้แล้ว ไม่ต้องแก้
 
-- Active Source : Vector ที่จะใช้กำหนดทิศทางของแสง (ส่วนใหญ่จะใช้ Directional Light)
-
-- Effect Source : Vector ที่จะเป็นตัวอ้างอิง (ซึ่งส่วนใหญ่จะใช้ Joint head ของตัวละคร)
-
-!!! note "ตั้งแต่ 24 พ.ย. 2026"
-    ใน shot ของ ETA และ KBA เงาบนหน้าของ Kafka เป็นแบบ key มือใน Timeline (Effect Source = `None`: key แค่ Left Shadow กับ Right Shadow ไม่วัดแสงหรือมุมเลย) ดู [Key เงา SDF บนหน้า (ต่อ Sequence)](sdf-keys.md)
+วิธี key ดูที่ [Key เงา SDF บนหน้า (ต่อ Sequence)](sdf-keys.md)
 
 # 2. Custom Gradient 
 
