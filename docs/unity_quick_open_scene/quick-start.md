@@ -13,6 +13,7 @@
 | **Aquarium, Jacob (AQB)** | `Assets/Timeline/AQB/AQB.unity` |
 | **Danger Zone (DZA)** | `Assets/Timeline/DZA/DZA.unity` |
 | **Danger Zone (DZB)** | `Assets/Timeline/DZB/DZB.unity` |
+| **Experimental Room (EXB)** | `Assets/Timeline/EXB/EXB.unity` |
 | **Aquarium** | `Assets/Map/Aquarium/Aquarium.unity` (เฉพาะห้อง ไม่มี Timeline) |
 | **Experimental Room** | `Assets/Map/ExperimentalRoom/ExperimentalRoom.unity` (เฉพาะห้อง ไม่มี Timeline) |
 | **Danger Zone** | `Assets/Map/DangerZone/DangerZone.unity` (เฉพาะห้อง ไม่มี Timeline) |
