@@ -11,6 +11,7 @@
 | **Entrance Room (ETA)** | `Assets/Timeline/ETA/ETA_scene.unity` |
 | **Aquarium (AQA)** | `Assets/Timeline/AQA/AQA.unity` |
 | **Aquarium, Jacob (AQB)** | `Assets/Timeline/AQB/AQB.unity` |
+| **Aquarium, footage (AQC)** | `Assets/Timeline/AQC/AQC.unity` |
 | **Danger Zone (DZA)** | `Assets/Timeline/DZA/DZA.unity` |
 | **Danger Zone (DZB)** | `Assets/Timeline/DZB/DZB.unity` |
 | **Experimental Room (EXB)** | `Assets/Timeline/EXB/EXB.unity` |
