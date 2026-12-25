@@ -9,6 +9,7 @@
 | **Kafka Bedroom (KBA)** | `Assets/Timeline/KBA/KBA.unity` |
 | **Kafka Bedroom (KBB)** | `Assets/Timeline/KBB/KBB.unity` |
 | **Entrance Room (ETA)** | `Assets/Timeline/ETA/ETA_scene.unity` |
+| **Entrance Room, footage (ETB)** | `Assets/Timeline/ETB/ETB.unity` |
 | **Aquarium (AQA)** | `Assets/Timeline/AQA/AQA.unity` |
 | **Aquarium, Jacob (AQB)** | `Assets/Timeline/AQB/AQB.unity` |
 | **Aquarium, footage (AQC)** | `Assets/Timeline/AQC/AQC.unity` |
