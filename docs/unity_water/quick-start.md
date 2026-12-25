@@ -22,6 +22,7 @@ Prefab น้ำสำเร็จรูปสำหรับตู้ปลา�
 | ตู้กลมหรือวงรี | **Shape** เป็น **Round** |
 | ผิวน้ำตอนมองจากด้านล่าง (มุมกล้องปกติ) | ที่ `M_WaterSurface` หัวข้อ **Seen from Below** |
 | น้ำใสหรือขุ่น | **Density** (0.03 ใส, 0.3 เข้ม) ตู้ยิ่งบางยิ่งต้องใส่มาก |
+| ให้น้ำใสเฉพาะบาง shot | ใส่ component **Water In Shot** บน object ใหม่ เลือกตู้ในช่อง **Waters** แล้วลด **Thickness** (0.1 = เหลือความขุ่น 10%) จากนั้นเปิด object นี้ด้วย Activation Track เฉพาะ shot นั้น ตู้ใน shot อื่นไม่เปลี่ยน |
 | ทิศของลำแสง | **Light Direction** |
 | จำนวนและขนาดฟอง | **Columns**, **Bubbles Per Column**, **Bubble Size**, **Rise Speed** |
 | เปลี่ยนตำแหน่งสายฟอง | **Seed** (เลขเดิมได้ฟองแบบเดิมทุกครั้งที่ render) |
